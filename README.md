@@ -1,4 +1,4 @@
-<img src="https://banners.beyondco.de/Filament%20Pennant.png?theme=light&packageManager=composer+require&packageName=gerenuk%2Ffilament-pennant&pattern=brickWall&style=style_1&description=Manage+Pennant+feature+flags+in+your+Filament+panel&md=1&showWatermark=0&fontSize=100px&images=flag" alt="Project banner">
+<img src="https://raw.githubusercontent.com/Gerenuk-LTD/filament-pennant/main/screenshots/cover.png" alt="Filament Pennant">
 
 # Filament Pennant
 
@@ -20,12 +20,13 @@ This package lets you manage [Laravel Pennant](https://laravel.com/docs/pennant)
     - [Feature Rollouts Page](#feature-rollouts-page)
     - [Bulk Actions](#bulk-actions)
     - [Replacing the Page](#replacing-the-page)
-5. [Testing](#testing)
-6. [Changelog](#changelog)
-7. [Contributing](#contributing)
-8. [Security Vulnerabilities](#security-vulnerabilities)
-9. [Credits](#credits)
-10. [License](#license)
+5. [Screenshots](#screenshots)
+6. [Testing](#testing)
+7. [Changelog](#changelog)
+8. [Contributing](#contributing)
+9. [Security Vulnerabilities](#security-vulnerabilities)
+10. [Credits](#credits)
+11. [License](#license)
 
 ## Version Compatibility
 
@@ -215,6 +216,28 @@ FilamentPennantPlugin::make()
 ```
 
 You can also override `table()` or `content()`, or pass any other Filament page. A page that doesn't extend `FeatureOverview` has to do its own access checks, because the plugin's options only apply through that class.
+
+## Screenshots
+
+### Relation Manager
+
+![Relation Manager](https://raw.githubusercontent.com/Gerenuk-LTD/filament-pennant/main/screenshots/relation-manager.png)
+
+### Toggle Confirmation
+
+![Toggle Confirmation](https://raw.githubusercontent.com/Gerenuk-LTD/filament-pennant/main/screenshots/toggle-confirm.png)
+
+### Grant Feature
+
+![Grant Feature](https://raw.githubusercontent.com/Gerenuk-LTD/filament-pennant/main/screenshots/grant-feature.png)
+
+### Feature Rollouts Page
+
+![Feature Rollouts Page](https://raw.githubusercontent.com/Gerenuk-LTD/filament-pennant/main/screenshots/feature-rollouts.png)
+
+### Bulk Actions
+
+![Bulk Actions](https://raw.githubusercontent.com/Gerenuk-LTD/filament-pennant/main/screenshots/bulk-turn-on.png)
 
 ## Testing
 
